@@ -1,0 +1,60 @@
+# General
+__pycache__/
+.DS_Store
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.log
+
+# Python tooling
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code / IDEs
+.vscode/
+.idea/
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+web/frontend/node_modules/
+web/frontend/dist/
+web/frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Backend models and artifacts
+web/backend/model/
+web/backend/models/
+web/backend/outputs/
+web/backend/.cache/
+
+# Local data and results
+*.csv
+*.json
+*.png
+*.pt
+*.bin
+outputs/
+logs/
+
+# OS files
+Thumbs.db
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+

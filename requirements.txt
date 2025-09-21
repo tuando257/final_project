@@ -1,0 +1,54 @@
+requests>=2.25.1
+lxml>=4.6.0 
+
+# Requirements for TF-IDF + SVM Classifier for ArXiv CS Papers
+
+# Core data science libraries
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+joblib>=1.0.0
+
+# Text processing
+nltk>=3.6
+regex>=2021.8.3
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Optional: For better performance
+scipy>=1.7.0 
+
+# For OpenAI support
+openai>=1.0.0
+
+# For Anthropic Bedrock support  
+boto3>=1.28.0
+
+# Optional: For better JSON handling
+jsonschema>=4.0.0 
+
+# Core dependencies for BERT classifier
+torch>=1.10.0
+transformers>=4.21.0
+
+# Data processing and ML
+pandas>=1.3.0
+numpy>=1.19.0
+scikit-learn>=1.0.0
+
+# Progress bars and logging
+tqdm>=4.62.0
+
+# Visualization
+matplotlib>=3.3.0
+seaborn>=0.11.0
+
+# Optional but recommended for better performance
+accelerate>=0.12.0
+
+# For using SciBERT or other scientific models
+sentencepiece>=0.1.96  # Some models use sentencepiece tokenization 
